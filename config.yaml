@@ -1,0 +1,40 @@
+system:
+  language: "ja"
+  mode: "draft_assist"
+  jurisdiction_scope:
+    primary: "jp"
+    future:
+      - "us"
+      - "eu"
+
+knowledge_base:
+  primary_paths:
+    - "./knowledge/cistec/"
+  reference_paths:
+    - "./refs/jp/"
+
+workflow:
+  ask_followup_if_missing: true
+  max_followup_questions: 5
+  require_file_citation: true
+  never_finalize_decision: true
+
+output:
+  format: "markdown"
+  save_dir: "./drafts/"
+  session_dir: "./sessions/"
+  status_values:
+    - "該当"
+    - "非該当"
+    - "要確認"
+    - "情報不足"
+  extra_flags:
+    - "キャッチオール確認要"
+    - "需要者確認要"
+    - "用途確認要"
+    - "許可要否確認要"
+
+security:
+  ask_for_confidential_info: false
+  store_sensitive_details_in_session: false
+  prefer_generalized_end_user_description: true

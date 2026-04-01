@@ -1,0 +1,15 @@
+# Generated drafts
+drafts/*
+!drafts/README.md
+
+# Session notes
+sessions/*
+!sessions/README.md
+
+# Product input notes
+input/product_notes/*
+!input/product_notes/初回入力テンプレート.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
